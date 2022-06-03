@@ -1,0 +1,4 @@
+project: PROJECT
+target: cryptofuzz-boringssl
+cmds:
+- cmd: /out/cryptofuzz-boringssl
