@@ -51,10 +51,10 @@ export INCLUDE_PATH_FLAGS=""
 cd $SRC/cryptofuzz
 python gen_repository.py
 
-go get golang.org/x/crypto/blake2b
-go get golang.org/x/crypto/blake2s
-go get golang.org/x/crypto/md4
-go get golang.org/x/crypto/ripemd160
+mkdir -p $GOPATH/src/golang.org/x/
+if [ ! -d $GOPATH/src/golang.org/x/crypto ]; then
+  git clone --depth 1 https://github.com/golang/crypto $GOPATH/src/golang.org/x/crypto
+fi
 
 # This enables runtime checks for C++-specific undefined behaviour.
 export CXXFLAGS="$CXXFLAGS -D_GLIBCXX_DEBUG"
