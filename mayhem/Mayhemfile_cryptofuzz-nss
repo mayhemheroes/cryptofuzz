@@ -1,0 +1,5 @@
+project: mayhemheroes/cryptofuzz
+target: cryptofuzz-nss
+cmds:
+  - cmd: /mayhem/cryptofuzz-nss
+    libfuzzer: true

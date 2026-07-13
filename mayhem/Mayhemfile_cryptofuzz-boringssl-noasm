@@ -1,0 +1,5 @@
+project: mayhemheroes/cryptofuzz
+target: cryptofuzz-boringssl-noasm
+cmds:
+  - cmd: /mayhem/cryptofuzz-boringssl-noasm
+    libfuzzer: true

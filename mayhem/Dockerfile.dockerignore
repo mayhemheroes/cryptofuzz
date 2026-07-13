@@ -1,0 +1,12 @@
+# dockerignore for the commit-image build (mayhem/Dockerfile).
+# Bake in the FULL repo (including .git history); drop only local build artifacts.
+build/
+out/
+*.o
+*.a
+*.so
+*.dylib
+**/__pycache__/
+.DS_Store
+*.swp
+*~

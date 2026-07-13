@@ -1,0 +1,5 @@
+project: mayhemheroes/cryptofuzz
+target: cryptofuzz-openssl
+cmds:
+  - cmd: /mayhem/cryptofuzz-openssl
+    libfuzzer: true
